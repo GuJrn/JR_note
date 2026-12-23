@@ -16,7 +16,7 @@
         28
     ],
     "font_size_index": 1,
-    "auto_pull_on_startup": true,
     "ui_font_pt": 0,
-    "page_count": 23
+    "page_count": 24,
+    "auto_pull_on_startup": true
 }
